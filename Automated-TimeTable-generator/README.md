@@ -91,3 +91,6 @@ Screenshot of Sem-1 CS
 
 Screenshot of Faculty timetable for Amishal Modi:
 ![image](https://github.com/pranshu05/OverclockedProcessors/assets/70943732/34314221-e04a-42cd-9182-8cc66319983a)
+
+Group Project | Personal copy for academic/reference use
+
